@@ -16,7 +16,7 @@ function RTE({
         control={control}
         render={({field: {onChange}}) => (
             <Editor
-            apiKey='REDACTED_TINYMCE_KEY'
+            apiKey={import.meta.env.VITE_TINYMCE_API_KEY}
             initialValue={defaultValue}
             init={{
                 branding: false,
